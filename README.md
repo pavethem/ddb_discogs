@@ -7,6 +7,16 @@ GTK3 UI only.
 
 Needs the DeaDBeeF headers, gtk3, jansson and libcurl.
 
+On Arch Linux:
+
+```
+sudo pacman -S --needed base-devel gtk3 jansson curl
+```
+
+DeaDBeeF includes the required headers.
+
+Then:
+
 ```
 make
 make install      # installs to ~/.local/lib/deadbeef/ddb_discogs.so
